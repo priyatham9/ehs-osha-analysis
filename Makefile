@@ -41,7 +41,7 @@ decision-audit:
 	PYTHONPATH=src $(PYTHON) -m ehs_osha.benchmark_fragility --raw data/raw --public-json docs/decision-audit-data.json
 
 test:
-	cd tests && $(PYTHON) -m unittest discover -s . -p "test_*.py"
+	PYTHONPATH=src $(PYTHON) -m unittest discover -s tests -p "test_*.py"
 
 clean-outputs:
 	rm -rf outputs/tables outputs/figures outputs/summary.json

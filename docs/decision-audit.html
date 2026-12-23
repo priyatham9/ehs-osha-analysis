@@ -11,7 +11,32 @@
     <link rel="stylesheet" href="decision-audit.css" />
     <script type="module" src="decision-audit.js"></script>
   <link rel="canonical" href="https://ehs-osha-analysis.vercel.app/decision-audit.html"><meta property="og:type" content="website"><meta property="og:title" content="A screening rule passed. The trend was still fragile."><meta property="og:description" content="Inspect real public filings, threshold sensitivity and the records that can reverse an annual injury-rate comparison."><meta property="og:url" content="https://ehs-osha-analysis.vercel.app/decision-audit.html"><meta property="og:image" content="https://ehs-osha-analysis.vercel.app/audit-preview.jpg"><meta name="twitter:card" content="summary_large_image">
-</head>
+<style>
+.ev-plot{display:grid;gap:16px;font:500 .9rem/1.35 system-ui,sans-serif;color:inherit;min-width:0}
+.ev-line{display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:baseline}
+.ev-line b{font-variant-numeric:tabular-nums;font-size:1.12rem;letter-spacing:-.025em}
+.ev-line>div{grid-column:1/-1;background:rgba(112,134,137,.19);height:10px;border-radius:2px;overflow:hidden}
+.ev-line i{display:block;height:100%;background:#177059;transform-origin:left}
+.ev-line:nth-child(even) i{background:#486aa3}
+.ev-line:nth-child(3) i{background:#af6438}
+@media(prefers-reduced-motion:no-preference){.ev-line i{animation:ev-grow .68s cubic-bezier(.2,.65,.35,1) both}@keyframes ev-grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+.ev-index{display:flex;align-items:center;flex-wrap:wrap;gap:6px 20px;padding:16px 0;border-top:1px solid currentColor;margin:24px 0 0;font:600 .9rem/1.5 system-ui,sans-serif}
+.ev-index a{color:inherit!important;display:inline-flex;align-items:center;min-height:42px;text-decoration:underline;text-underline-offset:4px}
+.ev-index a:hover{opacity:.82}
+.ev-index a:focus-visible,.ev-feature a:focus-visible,.ev-feature summary:focus-visible{outline:3px solid #bf8030;outline-offset:4px}
+.ev-feature.audit-entry{background:#f1f5f1;color:#152f2b;display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,78px);border:0;border-top:3px solid #1a614c;margin:32px auto;max-width:1160px;width:calc(100% - 40px);padding:clamp(20px,3vw,44px);align-items:center;box-sizing:border-box;line-height:1.5}
+.ev-feature.audit-entry h2{font:400 clamp(1.7rem,3vw,2.65rem)/1.1 Georgia,serif;text-transform:none;letter-spacing:-.032em;text-wrap:balance;margin:12px 0}
+.ev-feature.audit-entry p{font:400 1rem/1.55 system-ui,sans-serif;color:#29433e;margin:0 0 18px}
+.ev-feature.audit-entry .audit-kicker{font:650 .73rem/1.4 system-ui;letter-spacing:.09em;color:#22624e;text-transform:uppercase;margin:0}
+.ev-feature.audit-entry a{border-radius:4px;padding:12px 18px;font-weight:600;min-height:44px;box-sizing:border-box;white-space:normal}
+.ev-feature aside{background:transparent;margin:0;padding:0;border:none;color:inherit}
+.ev-feature details{font:500 .86rem/1.5 system-ui;margin-top:18px;border-top:1px solid #bdcfc5}
+.ev-feature summary{padding:12px 0;cursor:pointer;color:#1f5b48;font-weight:650}
+.ev-feature.audit-entry details p{font-size:.9rem;margin-bottom:0}
+@media(max-width:780px){.ev-feature.audit-entry{grid-template-columns:minmax(0,1fr);margin:18px auto;width:calc(100% - 28px)}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ev-feature.audit-entry{background:#182c26;color:#ecf5ed}:root:not([data-theme=light]) .ev-feature.audit-entry :is(p,h2,summary){color:inherit}}
+:root[data-theme=dark] .ev-feature.audit-entry{background:#182c26;color:#ecf5ed}:root[data-theme=dark] .ev-feature.audit-entry :is(p,h2,summary){color:inherit}
+</style><style>.ev-index{max-width:1120px;width:92%;margin:0 auto 16px;border:0;border-bottom:1px solid #839c92;padding:4px 0}.ev-index a:last-child{margin-left:auto}html{scroll-padding-top:85px}@media(max-width:680px){.ev-index{gap:2px 14px;font-size:.8rem}.ev-index a:last-child{margin-left:0}}</style></head>
   <body>
     <a class="skip" href="#investigation">Skip to investigation</a>
     <header>
@@ -24,7 +49,7 @@
         ><a href="https://priyatham9.github.io/labs/">All projects ↗︎</a>
       </nav>
     </header>
-    <main>
+    <main><nav class="ev-index" aria-label="Investigation sections"><a href="#investigation">Compare the rates ↓</a><a href="#records">Inspect the filings ↓</a><a href="#method">Review the method ↓</a><a href="./">Project overview ↗</a></nav>
       <section class="opening">
         <p class="eyebrow">OSHA ITA / EMPIRICAL SENSITIVITY STUDY</p>
         <h1>A screening rule passed.<br />The trend was still fragile.</h1>

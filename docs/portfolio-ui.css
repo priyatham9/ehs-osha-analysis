@@ -60,3 +60,10 @@ body .pc-reports a{display:grid;grid-template-columns:minmax(175px,1fr) 2fr;gap:
 .pc-reports a span{color:var(--pm)}
 body .pc-reports a:hover{background:var(--pw)}
 @media(max-width:620px){body .pc-reports a{grid-template-columns:1fr;gap:5px}}
+/* Section links inherit their text color in the original investigation styles. */
+html:root[data-area] body nav.ev-index a{background:transparent!important;color:var(--pf)!important;border:1px solid var(--pl);border-radius:8px;padding:6px 12px;box-sizing:border-box;text-decoration:none}
+html:root[data-area] body nav.ev-index{gap:8px}
+html:root[data-area] body nav.ev-index a:is(:hover,:focus-visible){background:var(--pw)!important;text-decoration:underline;opacity:1}
+html[data-theme=dark] .retention-table :is(td,th).retained{background:#1c413b;color:#cdf5e8}
+html[data-theme=dark] .retention-table :is(td,th).lost{background:#483222;color:#ffe1c6}
+html[data-theme=dark] .evidence-figure .track{background:#39465a}
